@@ -1,0 +1,3 @@
+{ "name": "e2e-tests", "version": "1.0.0", "private": true,
+  "scripts": { "test": "playwright test", "list": "playwright test --list" },
+  "devDependencies": { "@playwright/test": "1.65.1" } }
